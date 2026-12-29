@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 - 2026-12-30
+
+- Update Spanish and add Catalan translations; preserve all other language catalogues and scheduler behaviour.
+- Thanks to Bernat Josep Banyuls i Sala for the community translation contribution.
+
 ## 1.2.0 - 2026-08-09
 
 - Uses the webtrees website timezone as the single authoritative timezone for daily email dates.

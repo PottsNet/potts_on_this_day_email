@@ -81,7 +81,7 @@ return new class extends AbstractModule implements ModuleCustomInterface, Module
 
     public function customModuleVersion(): string
     {
-        return '1.2.0';
+        return '1.2.1';
     }
 
     public function customModuleLatestVersion(): string
